@@ -54,7 +54,7 @@ import java.util.TimeZone
 internal class Ikiru(context: MangaLoaderContext) :
     PagedMangaParser(context, MangaParserSource.IKIRU, pageSize = 21) {
 
-    override val configKeyDomain = ConfigKey.Domain("09.ikiru.wtf")
+    override val configKeyDomain = ConfigKey.Domain("v1.ikiru.wtf")
     override val userAgentKey = ConfigKey.UserAgent(UserAgents.CHROME_DESKTOP)
 
     override fun onCreateConfig(keys: MutableCollection<ConfigKey<*>>) {
